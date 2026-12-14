@@ -1,6 +1,19 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Wakadaiko Seishin · Memorial | ACEMA</title><meta name="robots" content="noindex"><link rel="icon" href="selo.png"><link rel="stylesheet" href="estilo.css">
-<link rel="stylesheet" href="grupo.css"><link rel="stylesheet" href="colecao.css"><body><div id="welcome">
-<button id="intro" aria-label="Pular abertura"><img src="selo.png" alt=""><strong>Wakadaiko Seishin</strong><small>ACEMA　 /　 MARINGÁ · PR</small></button>
+<link rel="stylesheet" href="grupo.css"><link rel="stylesheet" href="colecao.css"><style>
+body:has(#intro:not([hidden])){overflow:hidden}
+#intro:not([hidden]){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;animation:none;padding:16px;box-sizing:border-box;overflow:auto}
+#intro[hidden]{display:none!important}
+#intro img{width:min(42vw,28dvh,205px);animation:pulso 3s ease-in-out infinite;margin-bottom:clamp(12px,4vh,38px)}
+@keyframes pulso{50%{transform:scale(1.055);filter:drop-shadow(0 0 16px #ffc97150)}}
+#intro strong{font:normal min(7.2vw,9vh,72px)/1.15 Georgia;letter-spacing:.015em;animation:none}
+#intro small{font:600 clamp(12px,2vh,18px) system-ui;letter-spacing:.42em;padding-left:.42em;margin-top:1vh;animation:none}
+#intro i{font:italic clamp(17px,2.4vw,28px)/1.45 Georgia;letter-spacing:0;text-transform:none;margin:clamp(14px,5vh,52px) 0;max-width:90vw;text-wrap:balance}
+#intro span{font:650 12px system-ui;letter-spacing:.16em;padding:14px 23px;border:1px solid #ffe4a8;border-radius:50px;color:#fff5d7}
+#intro:focus-visible span,#intro span:hover{color:#95141a;background:#fff5d7}
+#intro.saindo:not([hidden]){animation:out .62s both cubic-bezier(.7,0,.25,1)}
+@media(max-height:450px){#intro img{width:19vh;margin-bottom:8px}#intro strong{font-size:7vh}#intro i{margin:2vh 0}#intro span{padding:9px 17px}}
+</style><body><div id="welcome">
+<button id="intro"><img src="selo.png" alt=""><strong>WAKADAIKO SEISHIN</strong><small>ACEMA</small><i>Cada vida, um ritmo. No taikô, ressoamos juntos.</i><span>CLIQUE PARA ACESSAR</span></button>
 <header><a href="#inicio"><img src="selo.png" alt="">Wakadaiko Seishin</a><nav><a href="#inicio">Início</a><a href="#memorando">Memorando</a><a href="#galeria">Galeria</a><a href="#lembrancas">Lembrancinhas</a><a href="#pessoas">Integrantes e visitantes</a><a href="#obrigado">Agradecimentos</a></nav></header>
 <main>
 <section id="sec-inicio">
@@ -76,4 +89,4 @@
 <div id="bar"><button id="back">‹ Voltar</button><span id="status" role="status">Enquadre a foto inteira</span></div>
 <div id="tools"><button id="play" hidden>Reproduzir</button><button id="sound" hidden>Ativar som</button><button id="pin" hidden class="primary">Ver sem câmera</button></div>
 </section>
-<script src="acervo.js"></script><script src="plano.js"></script><script src="fotoar.js"></script><script src="colecao.js"></script><script src="rotas.js"></script><script src="pessoas.js"></script></body></html>
+<script src="acervo.js"></script><script src="plano.js"></script><script src="fotoar.js"></script><script src="colecao.js"></script><script src="entrada.js"></script><script src="pessoas.js"></script></body></html>
