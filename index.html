@@ -1,29 +1,44 @@
-<!doctype html>
-<html lang="pt-BR">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="theme-color" content="#100f10">
-<title>Wakadaiko Seishin • 2026</title>
-<link rel="icon" href="selo.png">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#100f10;color:#fff8eb;font:16px/1.4 system-ui,sans-serif}button{font:inherit;cursor:pointer;color:inherit;touch-action:manipulation;background:#262427;border:1px solid #ffffff28;padding:12px 16px;border-radius:30px;font-weight:630}button:active{transform:scale(.98)}button:focus-visible{outline:3px solid #f7dc81}button:disabled{opacity:.6}button.primary{background:#f0d486;color:#20150f;border:none}button.ghost{background:none;border:none;color:#ddd3c9;font-size:14px}button svg{width:20px;vertical-align:middle;margin-right:7px}#welcome{margin:auto;max-width:510px;padding:max(19px,env(safe-area-inset-top)) 25px max(18px,env(safe-area-inset-bottom));min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(ellipse at 50% 32%,#342021,transparent 66%)}[hidden]{display:none!important}
-header,footer{display:flex;align-items:center;justify-content:space-between;width:100%;letter-spacing:.15em;font-size:11px;font-weight:700;color:#e6ca86}header{padding-bottom:14px;border-bottom:1px solid #f4d99940}header img{width:32px;margin-right:10px;vertical-align:middle}header span:last-child{color:#f5ecdd}footer{margin-top:18px;font-size:10px;letter-spacing:.12em;color:#b7afa8}
-#art{position:relative;width:min(100%,42svh);aspect-ratio:1.26;margin:18px auto 10px}#art img{position:absolute}#disc{width:80%;top:0;right:-2%;animation:spin 35s linear infinite}#mark{width:21%;top:37%;right:27%}#print{width:62%;top:9%;left:1%;border:7px solid #faf5e8;border-bottom-width:18px;transform:rotate(-6deg);box-shadow:4px 8px 20px #0008}
-@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){#disc{animation:none}}
-small{color:#edcb77;letter-spacing:.24em;font-weight:700;font-size:11px}h1{font-family:Georgia,serif;letter-spacing:-.045em;font-size:clamp(30px,8.2vw,44px);font-weight:500;margin:4px 0;line-height:1.1}p{color:#d1c9c0;margin:12px auto 20px;max-width:335px;font-size:15px}#welcome button{width:100%}#start{padding:15px}#error{color:#ffbfaa;margin:4px 0;font-size:14px}
-#stage{position:fixed;inset:0;overflow:hidden;background:#080809}#cam{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#movie{position:absolute;top:0;left:0;transform-origin:0 0;width:400px;height:400px;background:black;pointer-events:none}#stage.fixed #movie{width:100%;height:100%;object-fit:contain;pointer-events:auto;transform:none!important}
-#bar,#tools{position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:16px;z-index:3}#bar{top:0;padding-top:max(14px,env(safe-area-inset-top));background:linear-gradient(#000a,transparent)}#tools{bottom:0;justify-content:center;flex-wrap:wrap;background:linear-gradient(transparent,#000a);padding-bottom:max(18px,env(safe-area-inset-bottom))}#stage button{font-size:14px;padding:12px 15px}#status{font-size:14px;text-shadow:0 1px 4px #000;background:#111c;padding:9px 13px;border-radius:19px}#guide{position:absolute;width:75vmin;height:75vmin;left:50%;top:50%;transform:translate(-50%,-50%);border:2px dashed #f5d37dcc;box-shadow:0 0 0 150vmax #0004;border-radius:15px}#guide img{width:65px;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 10px #0008;border:2px solid white}#stage.fixed #tools,#stage.fixed #guide,#stage.fixed #cam{display:none}#stage.fixed #bar{right:auto}#stage.fixed #status{display:none}#stage.fixed #back{opacity:.72}
-</style>
-<main id="welcome">
-<header><span><img src="selo.png" alt="">ACEMA</span><span>MARINGÁ · PR</span></header>
-<div id="art"><img id="disc" src="vinil.webp" alt=""><img id="mark" src="selo.png" alt=""><img id="print" src="foto.jpg" alt="Montagem de nove fotos dos treinos do Seishin"></div>
-<small>RETROSPECTIVA 2026</small><h1>Wakadaiko Seishin</h1>
-<p>Permita o uso da câmera e enquadre a foto inteira. A retrospectiva vai aparecer sobre ela.</p>
-<button class="primary" id="start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8V3h5m10 0h5v5m0 8v5h-5M7 21H2v-5"/><circle cx="12" cy="12" r="5"/></svg>Abrir câmera</button>
-<button class="ghost" id="direct">Assistir sem câmera</button><span id="error" role="alert"></span>
-<footer><span>05:41</span><span>YOASOBI — IDOL</span></footer>
-</main>
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Wakadaiko Seishin · Memorial | ACEMA</title><meta name="robots" content="noindex"><link rel="icon" href="selo.png"><link rel="stylesheet" href="estilo.css">
+<body><div id="welcome">
+<button id="intro" aria-label="Pular abertura"><img src="selo.png" alt=""><strong>Wakadaiko Seishin</strong><small>ACEMA　 /　 MARINGÁ · PR</small></button>
+<header><a href="#inicio"><img src="selo.png" alt="">Wakadaiko Seishin</a><nav><a href="#inicio">Início</a><a href="#memorando">Memorando</a><a href="#lembrancas">Lembrancinhas</a></nav></header>
+<main>
+<section id="sec-inicio">
+<div class="hero"><div class="copy"><small>MARINGÁ · PR　 /　 DESDE 2024</small>
+<h1>O espírito  <br>do <i>taikô</i></h1>
+<p>O que acontece quando os jovens do Wakadaiko crescem? Entre trabalho, estudos e família, a gente encontra outro horário para tocar.</p>
+<p>Em 2024, criamos o Wakadaiko Seishin na ACEMA. Aqui, adultos que cresceram tocando juntos voltam a dividir o salão, cuidam da saúde e passam adiante a arte do tambor japonês.</p>
+<a class="cta" href="#lembrancas">Abrir foto em realidade aumentada　↗</a><a class="more" href="#memorando">Ler o memorando completo →</a></div>
+<figure><div class="frame"><img id="slide" alt=""></div><figcaption><div><small id="date"></small><div id="caption"></div></div><div class="controls"><button id="ant" aria-label="Anterior">‹</button><button id="auto" aria-label="Pausar slides">Ⅱ</button><button id="prox" aria-label="Próxima">›</button></div></figcaption></figure></div>
+</section>
+<article id="sec-memorando" hidden>
+<small>DEPARTAMENTO DE TAIKÔ　 /　 ACEMA</small><h1>Memorando</h1>
+<p class="lead">O Wakadaiko Seishin nasceu em 2024 para que a vida adulta também tivesse lugar no taikô.</p>
+<h2>De onde viemos</h2>
+<p>Somos um grupo de percussão japonesa do Departamento de Taikô da Associação Cultural e Esportiva de Maringá (ACEMA). O departamento reúne várias gerações de tocadores e familiares, entre eles pais, tios e avós.</p>
+<p>O Wakadaiko (若太鼓), nosso grupo principal, aproxima crianças e jovens da cultura japonesa. Em japonês, <i>wakai</i> (若い) significa jovem e <i>taikô</i> (太鼓) significa tambor. Para nós, o taikô também é a arte de tocar o tambor japonês.</p>
+<p>O Wakadaiko tem funcionamento próprio. Prioriza crianças e jovens, sobretudo nas decisões que envolvem seu bem-estar e a convivência. Ensina a assumir responsabilidades e compromissos e oferece oportunidades de viajar, participar de encontros, fazer apresentações e compartilhar momentos de lazer.</p>
+<h2>O que nos une</h2>
+<p>Escolhemos o nome Seishin (精神), espírito, para lembrar que o espírito jovem pede cuidado. Nos treinos, a música, o movimento e a dança nos ajudam a cultivar quatro dimensões da vida.</p>
+<dl><dt>Corpo</dt><dd>Desenvolvemos força e agilidade com prática regular e intensidade adequada a cada pessoa.</dd><dt>Mente</dt><dd>Exercitamos clareza, criatividade, raciocínio, flexibilidade e disciplina.</dd><dt>Coração</dt><dd>Cuidamos dos laços que nos ligam ao tambor, à família, aos amigos e à comunidade.</dd><dt>Alma</dt><dd>No palco, compartilhamos o que aprendemos sobre a cultura japonesa e a filosofia do taikô.</dd></dl>
+<h2>Quem participa</h2>
+<p>O Seishin reúne adultos que já contribuíram para o Wakadaiko nos treinos, nas apresentações, nos eventos e no cuidado com os instrumentos. É uma extensão do grupo principal para que os compromissos com os estudos, o trabalho ou a família não interrompam esse vínculo.</p>
+<p>Integrantes do Wakadaiko que atendem aos requisitos técnicos também são bem-vindos nos horários autorizados pela associação. Cada pessoa participa conforme sua disponibilidade e assume direitos e deveres junto ao departamento. Tocadores de diferentes épocas aprendem uns com os outros e respeitam os limites de cada colega.</p>
+<h2>Preparação técnica</h2>
+<p>Quem chega ao Seishin já deve dominar os fundamentos necessários para acompanhar os aquecimentos e exercícios.</p>
+<ul><li>Prática de okedodaiko e shimedaiko.</li><li>Saudação (orei), alongamento e postura (kamae).</li><li>Kihon completo, com batidas altas, médias e baixas, mitsuji, tempo e contratempo.</li><li>Cuidados com o uso, a manutenção e o armazenamento dos instrumentos.</li></ul>
+<h2>Treinos e inscrição</h2>
+<p><b>Segundas, das 19h às 21h<br>Sábados, das 8h às 11h</b></p>
+<p>Os treinos dependem da disponibilidade do salão e dos instrumentos. Conforme as normas do departamento e da associação, quem treina semanalmente ou deseja participar de atividades sociais ou apresentações deve se associar à ACEMA e se inscrever no departamento.</p>
+<h2>Nosso compromisso com a comunidade</h2>
+<p>Contribuímos ao tocar, ensinar, compartilhar conhecimentos e participar dos encontros sociais. Ajudamos a adquirir e conservar os instrumentos. Cada tambor representa o esforço de muitas pessoas, e todos nós cuidamos desse patrimônio.</p>
+<p>Priorizamos a divulgação da cultura japonesa em Maringá, com apresentações na associação, no Festival Nipo-Brasileiro e em espetáculos locais, como o Taiko Show. Também buscamos recursos para a compra e a manutenção dos instrumentos.</p>
+<p>Viagens e apresentações conjuntas com o Wakadaiko são ocasionais e dependem de preparação, consenso e alinhamento com as lideranças e a diretoria.</p>
+<h2>No palco</h2><p>Buscamos precisão técnica, originalidade e expressão. Na criação de cada apresentação, pensamos na estética, na profundidade da narrativa e no contexto cultural. A produção deve favorecer a conexão entre os tocadores, a interação com o público e o impacto da apresentação.</p>
+<a class="more" href="#lembrancas">Conhecer as lembrancinhas →</a></article>
+<section id="sec-lembrancas" hidden><small>ACERVO　 /　 WAKADAIKO SEISHIN</small><h1>Lembrancinhas</h1><div id="years"></div>
+<div class="hero album"><img id="print" alt="Foto impressa que ativa a retrospectiva"><div><small id="credit"></small><h2 id="title"></h2><p>Toque em “Abrir câmera”, permita o acesso e enquadre a montagem inteira. O vídeo acompanha a foto. Para soltar o celular, toque em “Ver sem câmera”.</p><button class="cta" id="start">Abrir câmera</button> <button id="direct">Assistir sem câmera</button><p id="error" role="status"></p><a id="download" download>Baixar foto para impressão ↓</a></div></div></section>
+</main><footer>WAKADAIKO SEISHIN　 /　 ACEMA　 ·　 MARINGÁ</footer></div>
 <section hidden id="stage">
 <video muted autoplay playsinline id="cam"></video>
 <div id="guide"><img src="foto.jpg" alt=""></div>
@@ -31,5 +46,4 @@ small{color:#edcb77;letter-spacing:.24em;font-weight:700;font-size:11px}h1{font-
 <div id="bar"><button id="back">‹ Voltar</button><span id="status" role="status">Enquadre a foto inteira</span></div>
 <div id="tools"><button id="play" hidden>Reproduzir</button><button id="sound" hidden>Ativar som</button><button id="pin" class="primary">Ver sem câmera</button></div>
 </section>
-<script src="tracker.js"></script><script src="app.js"></script>
-</html>
+<script src="acervo.js"></script><script src="plano.js"></script><script src="camera.js"></script><script src="memoria.js"></script></body></html>
