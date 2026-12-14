@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Wakadaiko Seishin · Memorial | ACEMA</title><meta name="robots" content="noindex"><link rel="icon" href="selo.png"><link rel="stylesheet" href="estilo.css">
-<body><div id="welcome">
+<link rel="stylesheet" href="grupo.css"><body><div id="welcome">
 <button id="intro" aria-label="Pular abertura"><img src="selo.png" alt=""><strong>Wakadaiko Seishin</strong><small>ACEMA　 /　 MARINGÁ · PR</small></button>
-<header><a href="#inicio"><img src="selo.png" alt="">Wakadaiko Seishin</a><nav><a href="#inicio">Início</a><a href="#memorando">Memorando</a><a href="#lembrancas">Lembrancinhas</a></nav></header>
+<header><a href="#inicio"><img src="selo.png" alt="">Wakadaiko Seishin</a><nav><a href="#inicio">Início</a><a href="#memorando">Memorando</a><a href="#lembrancas">Lembrancinhas</a><a href="#pessoas">Integrantes e visitantes</a><a href="#obrigado">Agradecimentos</a></nav></header>
 <main>
 <section id="sec-inicio">
 <div class="hero"><div class="copy"><small>MARINGÁ · PR　 /　 DESDE 2024</small>
@@ -21,6 +21,14 @@
 <h2>O que nos une</h2>
 <p>Escolhemos o nome Seishin (精神), espírito, para lembrar que o espírito jovem pede cuidado. Nos treinos, a música, o movimento e a dança nos ajudam a cultivar quatro dimensões da vida.</p>
 <dl><dt>Corpo</dt><dd>Desenvolvemos força e agilidade com prática regular e intensidade adequada a cada pessoa.</dd><dt>Mente</dt><dd>Exercitamos clareza, criatividade, raciocínio, flexibilidade e disciplina.</dd><dt>Coração</dt><dd>Cuidamos dos laços que nos ligam ao tambor, à família, aos amigos e à comunidade.</dd><dt>Alma</dt><dd>No palco, compartilhamos o que aprendemos sobre a cultura japonesa e a filosofia do taikô.</dd></dl>
+<figure class="origem" aria-label="A construção do símbolo do Wakadaiko Seishin">
+<small>A ORIGEM DO EMBLEMA</small>
+<div class="trio">
+<div><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="53" fill="#e52a30" stroke="#271719" stroke-width="3"/><circle cx="60" cy="60" r="46" fill="none" stroke="#271719" stroke-width="2"/></svg>Wakai<small>Jovem</small><b lang="ja">若</b></div>
+<div><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="31" fill="#e52a30" stroke="#271719" stroke-width="4"/></svg>Taikô<small>Tambor japonês</small><b lang="ja">太鼓</b></div>
+<div><svg viewBox="0 0 120 120" role="img" aria-label="Mente, coração, alma e corpo"><path d="M60 16 104 60 60 104 16 60Z" stroke="#271719" stroke-width="2" fill="none"/><g fill="#271719" stroke="#eac64f" stroke-width="4"><circle cx="60" cy="16" r="11"/><circle cx="104" cy="60" r="11"/><circle cx="60" cy="104" r="11"/><circle cx="16" cy="60" r="11"/></g></svg>Seishin<small>Espírito</small><b lang="ja">精神</b></div></div>
+<div class="marca"><img src="selo.png" alt="Emblema do Wakadaiko Seishin"><div>Wakadaiko Seishin<br><span lang="ja">若太鼓精神</span></div></div>
+<figcaption>Os quatro pontos do emblema representam o equilíbrio entre corpo, mente, coração e alma.</figcaption></figure>
 <h2>Quem participa</h2>
 <p>O Seishin reúne adultos que já contribuíram para o Wakadaiko nos treinos, nas apresentações, nos eventos e no cuidado com os instrumentos. É uma extensão do grupo principal para que os compromissos com os estudos, o trabalho ou a família não interrompam esse vínculo.</p>
 <p>Integrantes do Wakadaiko que atendem aos requisitos técnicos também são bem-vindos nos horários autorizados pela associação. Cada pessoa participa conforme sua disponibilidade e assume direitos e deveres junto ao departamento. Tocadores de diferentes épocas aprendem uns com os outros e respeitam os limites de cada colega.</p>
@@ -37,13 +45,29 @@
 <h2>No palco</h2><p>Buscamos precisão técnica, originalidade e expressão. Na criação de cada apresentação, pensamos na estética, na profundidade da narrativa e no contexto cultural. A produção deve favorecer a conexão entre os tocadores, a interação com o público e o impacto da apresentação.</p>
 <a class="more" href="#lembrancas">Conhecer as lembrancinhas →</a></article>
 <section id="sec-lembrancas" hidden><small>ACERVO　 /　 WAKADAIKO SEISHIN</small><h1>Lembrancinhas</h1><div id="years"></div>
-<div class="hero album"><img id="print" alt="Foto impressa que ativa a retrospectiva"><div><small id="credit"></small><h2 id="title"></h2><p>Toque em “Abrir câmera”, permita o acesso e enquadre a montagem inteira. O vídeo acompanha a foto. Para soltar o celular, toque em “Ver sem câmera”.</p><button class="cta" id="start">Abrir câmera</button> <button id="direct">Assistir sem câmera</button><p id="error" role="status"></p><a id="download" download>Baixar foto para impressão ↓</a></div></div></section>
+<div class="hero album"><img id="print" alt="Foto impressa que ativa a retrospectiva"><div><small id="credit"></small><h2 id="title"></h2><p>Toque em “Abrir câmera”, permita o acesso e enquadre a montagem inteira. O vídeo acompanha a foto. Para soltar o celular, toque em “Ver sem câmera”.</p><button class="cta" id="start">Abrir câmera</button> <button id="direct" disabled hidden>Assistir sem câmera</button><p id="error" role="status"></p><a id="download" download>Baixar foto para impressão ↓</a></div></div></section>
+<section id="sec-pessoas" hidden>
+<small>MEMÓRIA DO GRUPO　 /　 2026</small><h1>Integrantes e visitantes</h1>
+<p id="total"></p><ul id="lista"></ul>
+<details id="editar"><summary>Editar, adicionar ou remover nomes</summary>
+<p>As mudanças ficam neste navegador. Para propor uma atualização do memorial, confira a lista e envie sua sugestão pelo GitHub. A proposta será pública e passará por revisão. Use apenas nomes, sem dados de contato.</p>
+<form id="formNome"><label for="nome">Nome</label><input id="nome" required maxlength="48" autocomplete="off"><button class="cta" id="salvar">Adicionar</button><button type="button" id="cancelar" hidden>Cancelar</button></form>
+<div role="status" id="aviso"></div><button id="restaurar">Restaurar lista publicada</button>
+<a class="more" id="pedido" target="_blank" rel="noopener" hidden>Propor atualização no GitHub ↗</a></details></section>
+<section id="sec-obrigado" hidden><small>MARINGÁ　 /　 NOSSAS RAÍZES</small><h1>Agradecimentos</h1>
+<div class="thanks"><div><h2>À ACEMA</h2><p>À Associação Cultural e Esportiva de Maringá, nosso obrigado por abrir as portas do salão para tantas gerações. É ali que voltamos a nos encontrar, cuidamos dos instrumentos e ensinamos uns aos outros.</p><a href="https://www.acema.com.br/">Conheça a ACEMA ↗</a></div>
+<div><h2>Ao Wakadaiko</h2><p>Foi no Wakadaiko que aprendemos as primeiras batidas e a ouvir quem toca ao nosso lado. Aos professores, colegas e familiares que fizeram parte desses anos, agradecemos por tudo o que hoje levamos para o Seishin.</p>
+<a href="https://www.instagram.com/wakadaiko/">Instagram ↗</a>　<a href="https://www.youtube.com/@wakadaikotaiko8244">YouTube ↗</a></div></div>
+<h2>O Wakadaiko no palco</h2><div class="thanks clips">
+<a href="https://www.youtube.com/watch?v=tIbA4gW2fmI" target="_blank" rel="noopener"><span><img loading="lazy" src="https://i.ytimg.com/vi/tIbA4gW2fmI/hqdefault.jpg" alt="Ibuki no Teatro Calil Haddad"></span><small>2014　 /　 CLAUDIO ICHIBA</small>Ibuki · Show de Taiko</a>
+<a href="https://www.youtube.com/watch?v=VkdkYtYF2CE" target="_blank" rel="noopener"><span><img loading="lazy" src="https://i.ytimg.com/vi/VkdkYtYF2CE/hqdefault.jpg" alt="Grupo Wakadaiko no Kawasuji Fest"></span><small>2024　 /　 CLAUDIO ICHIBA</small>XVI Kawasuji Fest · Maringá</a></div>
+<p>Mais registros nos canais de <a href="https://www.youtube.com/@claudioichiba6501">Claudio Ichiba ↗</a> e <a href="https://www.youtube.com/@Yugou.G">Yugou.G ↗</a></p></section>
 </main><footer>WAKADAIKO SEISHIN　 /　 ACEMA　 ·　 MARINGÁ</footer></div>
 <section hidden id="stage">
 <video muted autoplay playsinline id="cam"></video>
 <div id="guide"><img src="foto.jpg" alt=""></div>
 <video hidden playsinline webkit-playsinline preload="metadata" id="movie"></video>
 <div id="bar"><button id="back">‹ Voltar</button><span id="status" role="status">Enquadre a foto inteira</span></div>
-<div id="tools"><button id="play" hidden>Reproduzir</button><button id="sound" hidden>Ativar som</button><button id="pin" class="primary">Ver sem câmera</button></div>
+<div id="tools"><button id="play" hidden>Reproduzir</button><button id="sound" hidden>Ativar som</button><button id="pin" hidden class="primary">Ver sem câmera</button></div>
 </section>
-<script src="acervo.js"></script><script src="plano.js"></script><script src="camera.js"></script><script src="memoria.js"></script></body></html>
+<script src="acervo.js"></script><script src="plano.js"></script><script src="fotoar.js"></script><script src="abas.js"></script><script src="pessoas.js"></script></body></html>
